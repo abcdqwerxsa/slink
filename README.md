@@ -32,7 +32,8 @@
 ## URL
 - **本地开发**: http://localhost:3000
 - **Sandbox 演示**: https://3000-ia8mr51xh87cidcblkaod-2e1b9533.sandbox.novita.ai
-- **生产环境**: 待部署到 Cloudflare Pages
+- **生产环境**: https://webapp-58b.pages.dev
+- **最新部署**: https://a017b0d0.webapp-58b.pages.dev
 
 ## 数据架构
 ### 数据模型
@@ -75,7 +76,7 @@ short_links (
 ## 部署说明
 ### 平台
 - **目标**: Cloudflare Pages
-- **状态**: ✅ 本地开发完成 / ⏳ 等待部署
+- **状态**: ✅ 已成功部署
 
 ### 技术栈
 - **后端**: Hono (v4.10.1)
